@@ -1,0 +1,25 @@
+{
+  "name": "tizen-jellyfin-lan",
+  "appName": "Jellyfin",
+  "version": "1.0.0",
+  "description": "TizenBrew module: opens your Jellyfin server's own web app, found automatically on the TV's network, and signs in with Quick Connect.",
+  "packageType": "mods",
+  "websiteURL": "http://127.0.0.1:8099/jellyfin",
+  "main": "main.js",
+  "evaluateScriptOnDocumentStart": false,
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaTrackPrevious",
+    "MediaTrackNext",
+    "MediaRewind",
+    "MediaFastForward"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sandbreak80/tizen-jellyfin-lan"
+  }
+}
